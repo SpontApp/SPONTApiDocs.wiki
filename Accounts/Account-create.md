@@ -1,6 +1,6 @@
 # Create Account
 
-**Url** - **<Your company domain>**.spont.cash/rest-api/v1/accounts/
+**Url** - _<Your company domain>_.spont.cash/rest-api/v1/accounts/
 
 **Method** - POST
 
