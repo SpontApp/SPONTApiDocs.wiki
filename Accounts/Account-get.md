@@ -36,69 +36,69 @@ GET method without id returns the details of all the accounts.
 ## Response
 ```
 {
+  "success" : 1,
   "errors" : [],
-     "success" : 1,
-     "result" : {
-        "pageNo" : 1,
-        "data" : [
-           {
-             "country" : "The Netherlands",
-             "state" : "Noord-Holland",
-             "street_number" : "61-105",
-             "postalcode" : "1018VN",
-             "custom_value" : "1250",
-             "id" : "1",
-             "discount" : "0.00",
-             "image" : "",
-             "email" : "account1@demo.com",
-             "name" : "Account1",
-             "street" : "Weesperstraat",
-             "active" : "1",
-             "has_discount" : "0",
-             "city" : "Amsterdam",
-             "balance" : "0",
-             "type" : ""
-          },
-          {
-            "country" : "The Netherlands",
-            "state" : "Noord-Holland",
-            "street_number" : "61-105",
-            "postalcode" : "1018VN",
-            "custom_value" : "1250",
-            "id" : "2",
-            "discount" : "0.00",
-            "image" : "",
-            "email" : "account2@demo.com",
-            "name" : "Account2",
-            "street" : "Weesperstraat",
-            "active" : "1",
-            "has_discount" : "0",
-            "city" : "Amsterdam",
-            "balance" : "0",
-            "type" : ""
-          },
-          {
-            "country" : "The Netherlands",
-            "state" : "Noord-Holland",
-            "street_number" : "61-105",
-            "postalcode" : "1018VN",
-            "custom_value" : "1250",
-            "id" : "3",
-            "discount" : "0.00",
-            "image" : "",
-            "email" : "account3@demo.com",
-            "name" : "Account3",
-            "street" : "Weesperstraat",
-            "active" : "1",
-            "has_discount" : "0",
-            "city" : "Amsterdam",
-            "balance" : "0",
-            "type" : ""
-          }
-        ],
-        "limit" : 0,
-        "total" : 3,
-        "totalPages" : 1
+  "result" : {
+      "pageNo" : 1,
+      "data" : [
+         {
+           "country" : "The Netherlands",
+           "state" : "Noord-Holland",
+           "street_number" : "61-105",
+           "postalcode" : "1018VN",
+           "custom_value" : "1250",
+           "id" : "1",
+           "discount" : "0.00",
+           "image" : "",
+           "email" : "account1@demo.com",
+           "name" : "Account1",
+           "street" : "Weesperstraat",
+           "active" : "1",
+           "has_discount" : "0",
+           "city" : "Amsterdam",
+           "balance" : "0",
+           "type" : ""
+        },
+        {
+          "country" : "The Netherlands",
+          "state" : "Noord-Holland",
+          "street_number" : "61-105",
+          "postalcode" : "1018VN",
+          "custom_value" : "1250",
+          "id" : "2",
+          "discount" : "0.00",
+          "image" : "",
+          "email" : "account2@demo.com",
+          "name" : "Account2",
+          "street" : "Weesperstraat",
+          "active" : "1",
+          "has_discount" : "0",
+          "city" : "Amsterdam",
+          "balance" : "0",
+          "type" : ""
+        },
+        {
+          "country" : "The Netherlands",
+          "state" : "Noord-Holland",
+          "street_number" : "61-105",
+          "postalcode" : "1018VN",
+          "custom_value" : "1250",
+          "id" : "3",
+          "discount" : "0.00",
+          "image" : "",
+          "email" : "account3@demo.com",
+          "name" : "Account3",
+          "street" : "Weesperstraat",
+          "active" : "1",
+          "has_discount" : "0",
+          "city" : "Amsterdam",
+          "balance" : "0",
+          "type" : ""
+        }
+      ],
+      "limit" : 0,
+      "total" : 3,
+      "totalPages" : 1
     }
 }
 ```

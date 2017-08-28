@@ -35,9 +35,9 @@ DELETE method is used to delete the specified account.
 ### Response:
 ```
 {
-   "result" : {},
-   "errors" : [],
-   "success" : 1
+  "success" : 1,
+  "errors" : [],
+  "result" : {}
 }
 ```
 
@@ -48,7 +48,7 @@ For example, if the id of an account is invalid, an error will be shown:
 ```
 //header
 {
-  "api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
+  "api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8e
 }
 ```
 
@@ -56,10 +56,10 @@ For example, if the id of an account is invalid, an error will be shown:
 ```
 {
   "success": 0,
-  "result": "",
   "errors": [
     "Invalid id"
-  ]
+  ],
+  "result": ""
 }
 ```
 

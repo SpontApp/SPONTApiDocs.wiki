@@ -27,10 +27,12 @@ account.
 **Url** - **<Your company domain>**.spont.cash/rest-api/v1/accounts/**<id>**
 
 ### Request:
+```
 	//header
 	{
 		"api-key": pLBhQ7ihuM0JXNVI7ixDQwP7BlAa7XCxgk4Sxg58S2DaohZN6NULvKxQpKOskzE8
 	}
+```
 
 ### Response:
 ```

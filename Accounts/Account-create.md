@@ -1,6 +1,6 @@
 # Create Account
 
-**Url** - _<Your company domain>_.spont.cash/rest-api/v1/accounts/
+**Url** - **<Your company domain>**.spont.cash/rest-api/v1/accounts/
 
 **Method** - POST
 
@@ -74,7 +74,6 @@ The POST method is used to create an account.
 ```
 
 ## Errors
-
 For example, if the name of an account is not specified, an error will be shown:
 
 ### Request:
@@ -102,8 +101,7 @@ For example, if the name of an account is not specified, an error will be shown:
 ```
 
 ## Error Messages
-
-The possible errors for this API calls are listed below.
+The possible errors for this API call are listed below.
 
 |	Error   							   |	Explanation																									           	|
 |:---------------------	   |:-------------------------------------------------------------------------|
