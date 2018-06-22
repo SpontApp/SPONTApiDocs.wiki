@@ -4,29 +4,29 @@
 
 **Method** - POST
 
-## Parameters...............................
+## Parameters
 
-| Attributes      | Type      | Value 				|	Description					| Required	|
+| Attributes      | Type      | Value                 |    Description                    | Required    |
 | ----------------|:---------:| -------------:|--------------------:|----------:|
-| id              | integer
-| account_id      | integer
-| title           |
-| code            |
-| payment_type    |
-| custom_payment  |
-| total           |
-| total_excl      |
-| subtotal_excl   |
-| status          |
-| discount        |
-| send_email      |
-| table_spot      |
-| balance_amount  |
-| discount_amount |
-| note            |
-| is_credit       |
-| email           |
-| table_id        |
+| id              | integer     1                     Order id                             Yes
+| account_id      | integer     1                     Account id                           Optional
+| title           | string                            Title                                Optional
+| code            | string      20180000106           Code                                                                 Yes
+| payment_type    | string      cash                  Payment type                                                 Optional
+| custom_payment  | string                            Custom payment                                             Optional
+| total           | number      10                    Total                                Optional
+| total_excl      | number      10                    Total excl                           Optional
+| subtotal_excl   | number      10                    Subtotal excl                        Optional
+| status          | string      Draft                 Status                               Optional
+| discount        | number      0                     Discount                             Optional
+| send_email      | string      qa@demo.com           Send email                           Optional
+| table_spot      | string                            Table spot                           Optional
+| balance_amount  | number      0                     Balance amount                       Optional
+| discount_amount | number      0                     Discount amount                      Optional
+| note            | string      Sample note           Note                                 Optional
+| is_credit       | boolean     0                     Is credit                            Optional
+| email           | string      qa@demo.com           Email                                Optional
+| table_id        | integer                           Table id                             Optional
 
 ## Description
 The POST method is used to create an order.
