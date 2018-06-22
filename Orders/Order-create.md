@@ -9,11 +9,11 @@
 | Attributes      | Type      | Value                 |    Description                    | Required    |
 | ----------------|:---------:| -------------:|--------------------:|----------:|
 | id              | integer  |    1          |            Order id                   |           Yes
-| account_id      | integer   |   1                     Account id          |                  Optional
-| title           | string    |                         Title                  |               Optional
+| account_id      | integer   |   1             |         Account id          |                  Optional
+| title           | string    |                   |       Title                  |               Optional  |
 | code            | string     |  20180000106      |      Code                |                                                  Yes
 | payment_type    | string  |     cash             |      Payment type        |                                          Optional
-| custom_payment  | string               |             Custom payment                                             Optional
+| custom_payment  | string             |   |             Custom payment         |                                      Optional
 | total           | number  |     10           |          Total           |                      Optional
 | total_excl      | number    |   10              |       Total excl          |                  Optional
 | subtotal_excl   | number    |   10                |     Subtotal excl       |                  Optional
