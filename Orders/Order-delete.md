@@ -30,7 +30,7 @@ DELETE method is used to delete the specified order.
 ```
 
 ## Errors
-For example, if the id of an account is invalid, an error will be shown:
+For example, if the id of an order is invalid, an error will be shown:
 
 ### Request:
 ```

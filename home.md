@@ -48,3 +48,12 @@ Then go to: Apps -> API -> Settings. Here you can generate your API KEY.
 | GET      | [List existing orders.](https://github.com/SpontApp/SPONTApiDocs/wiki/Order-get)                        |
 | GET (id) | [Get information about an existing order.](https://github.com/SpontApp/SPONTApiDocs/wiki/Order-details) |
 | PUT      | [Update an existing order](https://github.com/SpontApp/SPONTApiDocs/wiki/Order-update)                  |
+
+### OrderItem API
+| Method   | Description |
+|----------|:------------|
+| POST     | [Create a new orderitem.](https://github.com/SpontApp/SPONTApiDocs/wiki/OrderItem-create)                       |
+| DELETE   | [Remove an existing orderitem.](https://github.com/SpontApp/SPONTApiDocs/wiki/OrderItem-delete)                 |
+| GET      | [List existing orderitems.](https://github.com/SpontApp/SPONTApiDocs/wiki/OrderItem-list)                       |
+| GET (id) | [Get information about an existing orderitem.](https://github.com/SpontApp/SPONTApiDocs/wiki/OrderItem-details) |
+| PUT      | [Update an existing orderitem](https://github.com/SpontApp/SPONTApiDocs/wiki/OrderItem-update)                  |

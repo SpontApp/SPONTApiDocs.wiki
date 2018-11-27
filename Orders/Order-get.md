@@ -1,4 +1,4 @@
-# Get Product
+# Get Order List
 
 **Url** - **<Your company domain>**.spont.cash/rest-api/v1/orders/
 

@@ -43,7 +43,7 @@ DELETE method is used to delete the specified product.
 ```
 
 ## Errors
-For example, if the id of an account is invalid, an error will be shown:
+For example, if the id of an product is invalid, an error will be shown:
 
 ### Request
 ```

@@ -1,4 +1,4 @@
-# Update Product
+# Update Order
 
 **Url** - **<Your company domain>**.spont.cash/rest-api/v1/orders/**<id>**
 
